@@ -1,0 +1,12 @@
+{
+  "name": "ut-chaincode",
+  "version": "1.0.0",
+  "description": "UT inspection smart contract for Hyperledger Fabric",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "fabric-contract-api": "^2.5.0"
+  }
+}
